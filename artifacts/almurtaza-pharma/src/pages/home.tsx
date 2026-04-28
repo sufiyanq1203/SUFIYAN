@@ -53,7 +53,8 @@ export default function Home() {
   };
 
   const handleWhatsApp = () => {
-    window.open("https://wa.me/918169789848", "_blank");
+    const message = encodeURIComponent("Hello, I'm interested in your pharmaceutical export services. Could you please share more details?");
+    window.open(`https://wa.me/918169789848?text=${message}`, "_blank");
   };
 
   return (
