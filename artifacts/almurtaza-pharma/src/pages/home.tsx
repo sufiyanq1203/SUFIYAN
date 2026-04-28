@@ -208,6 +208,39 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Stats Strip */}
+      <section className="py-16 px-6 bg-primary text-primary-foreground relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 pointer-events-none">
+          <div className="absolute -top-20 -left-20 w-96 h-96 rounded-full bg-accent blur-3xl" />
+          <div className="absolute -bottom-20 -right-20 w-96 h-96 rounded-full bg-secondary blur-3xl" />
+        </div>
+        <div className="container mx-auto relative">
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true }}
+            className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center"
+          >
+            {[
+              { value: "16+", label: "Countries Served" },
+              { value: "8", label: "Product Categories" },
+              { value: "24h", label: "Inquiry Response" },
+              { value: "100%", label: "Documentation Support" }
+            ].map((stat, i) => (
+              <motion.div
+                key={i}
+                variants={itemVariants}
+                className="flex flex-col items-center justify-center px-2 md:border-r last:border-r-0 border-primary-foreground/10"
+              >
+                <div className="text-5xl lg:text-6xl font-serif font-bold text-accent mb-2">{stat.value}</div>
+                <div className="text-xs md:text-sm font-medium uppercase tracking-widest text-primary-foreground/70">{stat.label}</div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
       {/* Products */}
       <section id="products" className="py-24 px-6 bg-card border-y border-border/50">
         <div className="container mx-auto">
