@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "j3AatEUvIyCHkQVRa0KED"
+uri = "file://artifacts/almurtaza-pharma/public/hero-globe.png"
+type = "image"
+title = "Abstract 3d globe trade routes"
+
+[[generated]]
+id = "KouCuvfE99aZpZMV8GYy2"
+uri = "file://artifacts/almurtaza-pharma/public/pharma-lab.png"
+type = "image"
+title = "Modern pharmaceutical laboratory"
+
+[[generated]]
+id = "KlE4y7fFZwV2JU9DZO_s5"
+uri = "file://artifacts/almurtaza-pharma/public/shipping-logistics.png"
+type = "image"
+title = "Modern shipping logistics cargo"

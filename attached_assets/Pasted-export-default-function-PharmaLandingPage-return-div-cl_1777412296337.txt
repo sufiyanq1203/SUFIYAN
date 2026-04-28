@@ -1,0 +1,144 @@
+export default function PharmaLandingPage() { return ( <div className="min-h-screen bg-white text-gray-900"> {/* Hero Section */} <section className="bg-gradient-to-r from-slate-900 to-slate-700 text-white py-20 px-6"> <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center"> <div> <p className="uppercase tracking-widest text-sm text-gray-300 mb-4"> Premium Global Pharmaceutical Exporter </p> <h1 className="text-5xl font-bold leading-tight mb-6"> AL MURTAZA INTERNATIONAL PHARMA </h1> <p className="text-lg text-gray-200 mb-8 leading-relaxed"> Reliable pharmaceutical export partner from India supplying premium quality medicines and healthcare products across all Gulf countries, the USA, the UK, and African markets. </p>
+
+<div className="flex flex-wrap gap-4">
+          <button className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-2xl shadow-lg font-semibold transition">
+            WhatsApp Inquiry
+          </button>
+
+          <button className="border border-white hover:bg-white hover:text-slate-900 px-6 py-3 rounded-2xl font-semibold transition">
+            View Products
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20">
+          <h3 className="text-2xl font-semibold mb-6">Why Buyers Choose Us</h3>
+
+          <div className="space-y-4 text-gray-200">
+            <div>✔ Trusted Indian sourcing network</div>
+            <div>✔ Competitive export pricing</div>
+            <div>✔ International documentation support</div>
+            <div>✔ Fast communication & shipment coordination</div>
+            <div>✔ Gulf & Africa market focus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* About */}
+  <section className="py-20 px-6 bg-gray-50">
+    <div className="max-w-6xl mx-auto text-center">
+      <h2 className="text-4xl font-bold mb-6">About Our Company</h2>
+      <p className="text-lg text-gray-600 leading-relaxed max-w-4xl mx-auto">
+        AL MURTAZA INTERNATIONAL PHARMA is an India-based pharmaceutical export company focused on supplying premium quality medicines and healthcare products to international buyers across Gulf countries, the USA, the UK, and African markets. We focus on building long-term business partnerships through reliable sourcing, transparent communication, competitive pricing, and professional export support.
+      </p>
+    </div>
+  </section>
+
+  {/* Products */}
+  <section className="py-20 px-6">
+    <div className="max-w-7xl mx-auto">
+      <div className="text-center mb-14">
+        <h2 className="text-4xl font-bold mb-4">Product Categories</h2>
+        <p className="text-gray-600 text-lg">
+          Wide range of pharmaceutical products available for export.
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-4 gap-6">
+        {[
+          'OTC Medicines',
+          'Antibiotics',
+          'Cardiac Medicines',
+          'General Pharma',
+          'Tablets & Capsules',
+          'Syrups & Injections',
+          'Surgical Products',
+          'Healthcare Supplies',
+        ].map((item) => (
+          <div
+            key={item}
+            className="bg-white rounded-3xl p-6 shadow-lg border hover:shadow-2xl transition"
+          >
+            <h3 className="text-xl font-semibold">{item}</h3>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Export Countries */}
+  <section className="py-20 px-6 bg-slate-900 text-white">
+    <div className="max-w-6xl mx-auto text-center">
+      <h2 className="text-4xl font-bold mb-8">Export Markets</h2>
+
+      <div className="flex flex-wrap justify-center gap-5 text-lg">
+        {['Oman', 'UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Bahrain', 'United States', 'United Kingdom', 'Kenya', 'Nigeria', 'Tanzania', 'South Africa', 'Uganda', 'Ghana', 'Ethiopia', 'Rwanda'].map(
+          (country) => (
+            <div
+              key={country}
+              className="bg-white/10 px-6 py-3 rounded-2xl border border-white/20"
+            >
+              {country}
+            </div>
+          )
+        )}
+      </div>
+    </div>
+  </section>
+
+  {/* Contact */}
+  <section className="py-20 px-6 bg-gray-50">
+    <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 className="text-4xl font-bold mb-6">Get In Touch</h2>
+        <p className="text-gray-600 text-lg mb-8 leading-relaxed">
+          Looking for a reliable pharmaceutical supplier from India? Contact us today for product inquiries, quotations, and export discussions.
+        </p>
+
+        <div className="space-y-4 text-lg">
+          <div>📧 almurtazapharma@gmail.com</div>
+          <div>📱 +91 81697 89848</div>
+          <div>📍 Mumbai, India</div>
+        </div>
+      </div>
+
+      <div className="bg-white rounded-3xl shadow-2xl p-8 border">
+        <div className="space-y-5">
+          <input
+            type="text"
+            placeholder="Your Name"
+            className="w-full border rounded-xl p-4"
+          />
+
+          <input
+            type="email"
+            placeholder="Email Address"
+            className="w-full border rounded-xl p-4"
+          />
+
+          <textarea
+            placeholder="Your Inquiry"
+            rows="5"
+            className="w-full border rounded-xl p-4"
+          ></textarea>
+
+          <button className="w-full bg-slate-900 hover:bg-slate-800 text-white py-4 rounded-2xl font-semibold transition">
+            Send Inquiry
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Footer */}
+  <footer className="bg-black text-gray-400 py-8 text-center">
+    <p>
+      © 2026 AL MURTAZA INTERNATIONAL PHARMA. All Rights Reserved.
+    </p>
+  </footer>
+</div>
+
+) }
