@@ -271,7 +271,7 @@ export default function Home() {
                 <MapPin className="w-5 h-5" /> Gulf Countries
               </h4>
               <ul className="space-y-3">
-                {['Oman', 'UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Bahrain'].map(country => (
+                {['Saudi Arabia', 'UAE', 'Oman', 'Qatar', 'Kuwait', 'Bahrain', 'Yemen', 'Iraq', 'Jordan', 'Lebanon'].map(country => (
                   <li key={country} className="flex items-center gap-3 text-primary-foreground/80">
                     <div className="w-1.5 h-1.5 rounded-full bg-accent/50" /> {country}
                   </li>
