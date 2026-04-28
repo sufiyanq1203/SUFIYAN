@@ -179,18 +179,21 @@ export default function Home() {
             >
               <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-3">Corporate Overview</h2>
               <h3 className="text-4xl lg:text-5xl font-serif font-bold text-primary mb-6 leading-tight">
-                Your Trusted Bridge to India's Pharma Ecosystem
+                Professional Pharmaceutical Exporters from India
               </h3>
+              <p className="text-lg text-muted-foreground mb-5 leading-relaxed font-light">
+                AL MURTAZA INTERNATIONAL PHARMA is a Mumbai-based pharmaceutical export house dedicated to delivering India's finest medicines and healthcare products to the world. Backed by a robust sourcing network of trusted Indian manufacturers, we serve hospitals, distributors, pharmacies, and government buyers across the Gulf, the United States, the United Kingdom, and Africa.
+              </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed font-light">
-                AL MURTAZA INTERNATIONAL PHARMA is a Mumbai-based pharmaceutical export company. We focus on building long-term business partnerships through reliable sourcing, transparent communication, competitive pricing, and professional export support.
+                We pride ourselves on being more than just a supplier — we are a long-term partner. Every shipment is handled with end-to-end care: rigorous quality checks, complete export documentation, transparent pricing, and responsive communication from inquiry to delivery. Our clients choose us for one reason: dependable service, every single time.
               </p>
               
               <div className="space-y-6">
                 {[
-                  "Stringent quality control and manufacturer vetting",
-                  "End-to-end cold chain logistics management",
-                  "Comprehensive regulatory documentation assistance",
-                  "Customized packaging and labeling solutions"
+                  "Trusted nationwide network of vetted Indian manufacturers",
+                  "Complete export documentation and regulatory support",
+                  "Competitive pricing with transparent, all-inclusive quotations",
+                  "Fast, reliable shipment coordination to 16+ countries"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-4">
                     <div className="mt-1 bg-accent/10 p-1 rounded-full">
