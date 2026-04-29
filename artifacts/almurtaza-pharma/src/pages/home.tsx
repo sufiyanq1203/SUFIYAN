@@ -146,16 +146,18 @@ export default function Home() {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.4 }}
-                className="mt-10 pt-8 border-t border-primary/10"
+                className="mt-12 pt-8 border-t border-primary/10"
               >
-                <p className="text-xs uppercase tracking-widest text-muted-foreground mb-4 font-semibold">Internationally Approved Standards</p>
-                <div className="flex flex-wrap items-center gap-3">
-                  {["WHO-GMP", "EU-GMP", "USFDA"].map((cert) => (
+                <p className="text-[11px] uppercase tracking-[0.25em] text-muted-foreground mb-5 font-semibold">Internationally Approved Standards</p>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-3">
+                  {["WHO-GMP", "EU-GMP", "USFDA", "CDSCO", "ISO 9001"].map((cert) => (
                     <div
                       key={cert}
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/5 border border-primary/15 backdrop-blur-sm"
+                      className="group inline-flex items-center gap-2.5 pl-3 pr-4 py-2.5 rounded-lg bg-card/80 border border-primary/15 backdrop-blur-sm shadow-sm hover:shadow-md hover:border-accent/40 hover:-translate-y-0.5 transition-all duration-300"
                     >
-                      <ShieldCheck className="w-4 h-4 text-accent" />
+                      <div className="flex items-center justify-center w-7 h-7 rounded-md bg-accent/10 group-hover:bg-accent/20 transition-colors">
+                        <ShieldCheck className="w-4 h-4 text-accent" />
+                      </div>
                       <span className="text-sm font-bold text-primary tracking-wide">{cert}</span>
                     </div>
                   ))}
@@ -493,22 +495,7 @@ export default function Home() {
             </div>
           </div>
           
-          <div className="pt-8 border-t border-primary-foreground/10">
-            <p className="text-xs uppercase tracking-widest text-primary-foreground/50 mb-5 text-center md:text-left font-semibold">Internationally Approved Standards</p>
-            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 mb-8">
-              {["WHO-GMP", "EU-GMP", "USFDA", "CDSCO", "ISO 9001"].map((cert) => (
-                <div
-                  key={cert}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-foreground/5 border border-primary-foreground/15"
-                >
-                  <ShieldCheck className="w-4 h-4 text-accent" />
-                  <span className="text-sm font-bold text-white tracking-wide">{cert}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="pt-6 border-t border-primary-foreground/10 text-center flex flex-col md:flex-row items-center justify-between gap-4 text-primary-foreground/50 text-sm font-light">
+          <div className="pt-8 border-t border-primary-foreground/10 text-center flex flex-col md:flex-row items-center justify-between gap-4 text-primary-foreground/50 text-sm font-light">
             <p>© 2026 AL MURTAZA INTERNATIONAL PHARMA. All Rights Reserved.</p>
             <p>Designed for Global Trade.</p>
           </div>
