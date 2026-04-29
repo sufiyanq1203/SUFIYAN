@@ -245,7 +245,7 @@ export default function Home() {
             className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center"
           >
             {[
-              { to: 16, suffix: "+", label: "Countries Served" },
+              { to: 30, suffix: "+", label: "Countries Served" },
               { to: 8, suffix: "", label: "Product Categories" },
               { to: 24, suffix: "h", label: "Inquiry Response" },
               { to: 100, suffix: "%", label: "Documentation Support" }
