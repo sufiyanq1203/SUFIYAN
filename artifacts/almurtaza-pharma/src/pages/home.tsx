@@ -21,6 +21,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import logoUrl from "@assets/almurtaza_logo_transparent.png";
 
 const staggerContainer = {
   hidden: { opacity: 0 },
@@ -82,12 +83,13 @@ export default function Home() {
     <div className="min-h-screen bg-background font-sans text-foreground overflow-x-hidden selection:bg-accent selection:text-white">
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/40 transition-all">
-        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Activity className="w-8 h-8 text-accent" />
-            <span className="font-serif font-bold text-xl tracking-tight leading-none text-primary">
-              AL MURTAZA<br/><span className="text-sm tracking-widest text-muted-foreground font-sans font-medium uppercase">Int'l Pharma</span>
-            </span>
+        <div className="container mx-auto px-6 h-24 flex items-center justify-between">
+          <div className="flex items-center">
+            <img
+              src={logoUrl}
+              alt="AL MURTAZA INTERNATIONAL PHARMA"
+              className="h-20 md:h-24 w-auto object-contain"
+            />
           </div>
           <div className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground">
             <a href="#about" className="hover:text-primary transition-colors">About Us</a>
@@ -101,7 +103,7 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6 overflow-hidden min-h-[90vh] flex items-center">
+      <section className="relative pt-36 pb-20 lg:pt-52 lg:pb-32 px-6 overflow-hidden min-h-[90vh] flex items-center">
         <div className="absolute inset-0 z-0">
           <img 
             src="/hero-globe.png" 
@@ -467,9 +469,12 @@ export default function Home() {
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
             <div className="lg:col-span-2">
-              <div className="flex items-center gap-2 mb-6">
-                <Activity className="w-6 h-6 text-accent" />
-                <span className="font-serif font-bold text-xl text-white">AL MURTAZA</span>
+              <div className="mb-6 inline-flex items-center bg-white rounded-lg p-3">
+                <img
+                  src={logoUrl}
+                  alt="AL MURTAZA INTERNATIONAL PHARMA"
+                  className="h-14 w-auto object-contain"
+                />
               </div>
               <p className="text-primary-foreground/60 max-w-sm mb-6 font-light">
                 Premium Global Pharmaceutical Exporter bridging India's manufacturing excellence with international healthcare needs.
