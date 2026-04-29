@@ -354,7 +354,7 @@ export default function Home() {
                 <MapPin className="w-5 h-5" /> Western Markets
               </h4>
               <ul className="space-y-3">
-                {['United States', 'United Kingdom'].map(country => (
+                {['United States', 'United Kingdom', 'Canada', 'Australia', 'Germany', 'France', 'Netherlands', 'Spain', 'Italy', 'New Zealand'].map(country => (
                   <li key={country} className="flex items-center gap-3 text-primary-foreground/80">
                     <div className="w-1.5 h-1.5 rounded-full bg-white/50" /> {country}
                   </li>
