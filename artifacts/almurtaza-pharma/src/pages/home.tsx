@@ -141,6 +141,26 @@ export default function Home() {
                   View Export Categories
                 </Button>
               </div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="mt-10 pt-8 border-t border-primary/10"
+              >
+                <p className="text-xs uppercase tracking-widest text-muted-foreground mb-4 font-semibold">Internationally Approved Standards</p>
+                <div className="flex flex-wrap items-center gap-3">
+                  {["WHO-GMP", "EU-GMP", "USFDA"].map((cert) => (
+                    <div
+                      key={cert}
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/5 border border-primary/15 backdrop-blur-sm"
+                    >
+                      <ShieldCheck className="w-4 h-4 text-accent" />
+                      <span className="text-sm font-bold text-primary tracking-wide">{cert}</span>
+                    </div>
+                  ))}
+                </div>
+              </motion.div>
             </motion.div>
           </div>
         </div>
