@@ -189,7 +189,7 @@ export default function Home() {
               </div>
               
               <div className="absolute -bottom-8 -right-8 bg-card p-8 rounded-3xl shadow-xl border border-border/50 max-w-xs">
-                <div className="text-5xl font-serif font-bold text-accent mb-2">16+</div>
+                <div className="text-5xl font-serif font-bold text-accent mb-2">30+</div>
                 <div className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Countries Served Worldwide</div>
               </div>
             </motion.div>
@@ -215,7 +215,7 @@ export default function Home() {
                   "Trusted nationwide network of vetted Indian manufacturers",
                   "Complete export documentation and regulatory support",
                   "Competitive pricing with transparent, all-inclusive quotations",
-                  "Fast, reliable shipment coordination to 16+ countries"
+                  "Fast, reliable shipment coordination to 30+ countries"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-4">
                     <div className="mt-1 bg-accent/10 p-1 rounded-full">
