@@ -272,7 +272,7 @@ export default function Home() {
             <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-3">Export Portfolio</h2>
             <h3 className="text-4xl lg:text-5xl font-serif font-bold text-primary mb-6">Comprehensive Product Categories</h3>
             <p className="text-lg text-muted-foreground font-light">
-              We source and export a wide range of WHO-GMP certified pharmaceutical products, medical devices, and healthcare supplies tailored to international market requirements.
+              We source and export a wide range of WHO-GMP, EU-GMP, and USFDA-approved pharmaceutical products, medical devices, and healthcare supplies tailored to international market requirements.
             </p>
           </div>
 
