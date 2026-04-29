@@ -493,7 +493,22 @@ export default function Home() {
             </div>
           </div>
           
-          <div className="pt-8 border-t border-primary-foreground/10 text-center flex flex-col md:flex-row items-center justify-between gap-4 text-primary-foreground/50 text-sm font-light">
+          <div className="pt-8 border-t border-primary-foreground/10">
+            <p className="text-xs uppercase tracking-widest text-primary-foreground/50 mb-5 text-center md:text-left font-semibold">Internationally Approved Standards</p>
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 mb-8">
+              {["WHO-GMP", "EU-GMP", "USFDA", "CDSCO", "ISO 9001"].map((cert) => (
+                <div
+                  key={cert}
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-foreground/5 border border-primary-foreground/15"
+                >
+                  <ShieldCheck className="w-4 h-4 text-accent" />
+                  <span className="text-sm font-bold text-white tracking-wide">{cert}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="pt-6 border-t border-primary-foreground/10 text-center flex flex-col md:flex-row items-center justify-between gap-4 text-primary-foreground/50 text-sm font-light">
             <p>© 2026 AL MURTAZA INTERNATIONAL PHARMA. All Rights Reserved.</p>
             <p>Designed for Global Trade.</p>
           </div>
