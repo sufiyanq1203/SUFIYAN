@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { motion, useInView, useMotionValue, useTransform, animate } from "framer-motion";
 import { 
   Globe, 
   ShieldCheck, 
@@ -34,6 +34,27 @@ const itemVariants = {
   hidden: { opacity: 0, y: 20 },
   show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 24 } }
 };
+
+function CountUp({ to, suffix = "", duration = 1.8 }: { to: number; suffix?: string; duration?: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true, margin: "-50px" });
+  const count = useMotionValue(0);
+  const rounded = useTransform(count, (latest) => Math.round(latest).toString());
+
+  useEffect(() => {
+    if (inView) {
+      const controls = animate(count, to, { duration, ease: "easeOut" });
+      return controls.stop;
+    }
+  }, [inView, to, duration, count]);
+
+  return (
+    <span ref={ref} className="inline-flex items-baseline">
+      <motion.span>{rounded}</motion.span>
+      {suffix && <span>{suffix}</span>}
+    </span>
+  );
+}
 
 export default function Home() {
   const { toast } = useToast();
@@ -224,17 +245,19 @@ export default function Home() {
             className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center"
           >
             {[
-              { value: "16+", label: "Countries Served" },
-              { value: "8", label: "Product Categories" },
-              { value: "24h", label: "Inquiry Response" },
-              { value: "100%", label: "Documentation Support" }
+              { to: 16, suffix: "+", label: "Countries Served" },
+              { to: 8, suffix: "", label: "Product Categories" },
+              { to: 24, suffix: "h", label: "Inquiry Response" },
+              { to: 100, suffix: "%", label: "Documentation Support" }
             ].map((stat, i) => (
               <motion.div
                 key={i}
                 variants={itemVariants}
                 className="flex flex-col items-center justify-center px-2 md:border-r last:border-r-0 border-primary-foreground/10"
               >
-                <div className="text-5xl lg:text-6xl font-serif font-bold text-accent mb-2">{stat.value}</div>
+                <div className="text-5xl lg:text-6xl font-serif font-bold text-accent mb-2">
+                  <CountUp to={stat.to} suffix={stat.suffix} />
+                </div>
                 <div className="text-xs md:text-sm font-medium uppercase tracking-widest text-primary-foreground/70">{stat.label}</div>
               </motion.div>
             ))}
